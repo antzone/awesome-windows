@@ -184,6 +184,10 @@ Windows装机必备软件
     
 
 办公效率
+*   [Orkas](https://orkas.ai/?source=gh_antzone)
+
+    开源、本地优先的桌面 AI 团队，由 Commander 通过一次对话协调专业智能体。
+
 
 *   [Office](https://products.office.com/zh-cn/home/)
     
