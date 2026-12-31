@@ -433,3 +433,7 @@ Windows装机必备软件
 *   [OBS Studio](https://obsproject.com)
     
     最受欢迎的直播应用
+
+*   [AudioGrab](https://github.com/Yang-YTY123/audiograb-video-audio-extractor)
+    
+    从视频中提取 192 kbps MP3 音频的 Windows 桌面工具，支持批量队列、失败重试和提取前剪辑
